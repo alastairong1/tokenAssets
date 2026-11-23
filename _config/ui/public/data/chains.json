@@ -44,18 +44,18 @@
 			"explorer": "https://explorer.inkonchain.com"
 		},
 		{
-			"id": "60808",
-			"name": "BOB",
-			"slug": "bob",
-			"count": 34,
-			"explorer": "https://explorer.gobob.xyz"
-		},
-		{
 			"id": "42220",
 			"name": "Celo",
 			"slug": "celo",
 			"count": 28,
 			"explorer": "https://celoscan.io"
+		},
+		{
+			"id": "60808",
+			"name": "BOB",
+			"slug": "bob",
+			"count": 34,
+			"explorer": "https://explorer.gobob.xyz"
 		},
 		{
 			"id": "1135",
@@ -127,18 +127,18 @@
 			"explorer": "https://mantlescan.xyz/"
 		},
 		{
-			"id": "747474",
-			"name": "Katana",
-			"slug": "katana",
-			"count": 15,
-			"explorer": "https://katanascan.com"
-		},
-		{
 			"id": "252",
 			"name": "Fraxtal",
 			"slug": "fraxtal",
 			"count": 34,
 			"explorer": "https://fraxscan.com"
+		},
+		{
+			"id": "747474",
+			"name": "Katana",
+			"slug": "katana",
+			"count": 15,
+			"explorer": "https://katanascan.com"
 		},
 		{
 			"id": "250",
