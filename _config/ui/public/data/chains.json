@@ -79,18 +79,18 @@
 			"explorer": "https://gnosisscan.io"
 		},
 		{
-			"id": "56",
-			"name": "BSC",
-			"slug": "bsc",
-			"count": 218,
-			"explorer": "https://bscscan.com"
-		},
-		{
 			"id": "137",
 			"name": "Polygon",
 			"slug": "polygon",
 			"count": 113,
 			"explorer": "https://polygonscan.com"
+		},
+		{
+			"id": "56",
+			"name": "BSC",
+			"slug": "bsc",
+			"count": 218,
+			"explorer": "https://bscscan.com"
 		},
 		{
 			"id": "34443",
@@ -127,18 +127,18 @@
 			"explorer": "https://mantlescan.xyz/"
 		},
 		{
-			"id": "252",
-			"name": "Fraxtal",
-			"slug": "fraxtal",
-			"count": 34,
-			"explorer": "https://fraxscan.com"
-		},
-		{
 			"id": "747474",
 			"name": "Katana",
 			"slug": "katana",
 			"count": 15,
 			"explorer": "https://katanascan.com"
+		},
+		{
+			"id": "252",
+			"name": "Fraxtal",
+			"slug": "fraxtal",
+			"count": 34,
+			"explorer": "https://fraxscan.com"
 		},
 		{
 			"id": "250",
