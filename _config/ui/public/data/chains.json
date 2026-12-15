@@ -58,6 +58,13 @@
 			"explorer": "https://explorer.gobob.xyz"
 		},
 		{
+			"id": "100",
+			"name": "Gnosis",
+			"slug": "gnosis",
+			"count": 26,
+			"explorer": "https://gnosisscan.io"
+		},
+		{
 			"id": "1135",
 			"name": "Lisk",
 			"slug": "lisk",
@@ -70,13 +77,6 @@
 			"slug": "polygon-zkevm",
 			"count": 2,
 			"explorer": "https://zkevm.polygonscan.com"
-		},
-		{
-			"id": "100",
-			"name": "Gnosis",
-			"slug": "gnosis",
-			"count": 26,
-			"explorer": "https://gnosisscan.io"
 		},
 		{
 			"id": "137",
@@ -127,18 +127,18 @@
 			"explorer": "https://mantlescan.xyz/"
 		},
 		{
-			"id": "747474",
-			"name": "Katana",
-			"slug": "katana",
-			"count": 15,
-			"explorer": "https://katanascan.com"
-		},
-		{
 			"id": "252",
 			"name": "Fraxtal",
 			"slug": "fraxtal",
 			"count": 34,
 			"explorer": "https://fraxscan.com"
+		},
+		{
+			"id": "747474",
+			"name": "Katana",
+			"slug": "katana",
+			"count": 15,
+			"explorer": "https://katanascan.com"
 		},
 		{
 			"id": "250",
