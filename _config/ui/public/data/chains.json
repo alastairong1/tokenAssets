@@ -58,13 +58,6 @@
 			"explorer": "https://explorer.gobob.xyz"
 		},
 		{
-			"id": "100",
-			"name": "Gnosis",
-			"slug": "gnosis",
-			"count": 26,
-			"explorer": "https://gnosisscan.io"
-		},
-		{
 			"id": "1135",
 			"name": "Lisk",
 			"slug": "lisk",
@@ -77,6 +70,13 @@
 			"slug": "polygon-zkevm",
 			"count": 2,
 			"explorer": "https://zkevm.polygonscan.com"
+		},
+		{
+			"id": "100",
+			"name": "Gnosis",
+			"slug": "gnosis",
+			"count": 26,
+			"explorer": "https://gnosisscan.io"
 		},
 		{
 			"id": "137",
@@ -155,18 +155,18 @@
 			"explorer": "https://soneium.blockscout.com"
 		},
 		{
-			"id": "80094",
-			"name": "Berachain",
-			"slug": "berachain",
-			"count": 9,
-			"explorer": "https://berascan.com"
-		},
-		{
 			"id": "324",
 			"name": "ZkSync Era",
 			"slug": "zksync-era",
 			"count": 7,
 			"explorer": "https://explorer.zksync.io/"
+		},
+		{
+			"id": "80094",
+			"name": "Berachain",
+			"slug": "berachain",
+			"count": 9,
+			"explorer": "https://berascan.com"
 		},
 		{
 			"id": "59144",
